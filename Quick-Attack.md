@@ -53,6 +53,7 @@ Extensibilidad futura:
 
 Izquierda
 Derecha
+
 5. Reglas del Sistema
 El combo tiene un máximo de 3 ataques consecutivos
 La dirección del ataque depende del input direccional al presionar J
@@ -61,17 +62,21 @@ Se puede cambiar de dirección en medio del combo
 Direcciones actualmente soportadas:
 Norte
 Sur
+
 6. Estado Actual (Implementación)
 Sistema en fase de prueba
 Solo existe una entrada activa:
 J
-Ataques no implementados
+
+Ataques no implementados:
+
 Launch Attack
 Tiene placeholder visual (caja verde)
 ❌ No implementado
 Power Attack
 Tiene placeholder visual (caja verde)
 ❌ No implementado
+
 7. Notas Técnicas
 El ataque hacia el Norte funciona como gatillo obligatorio del sistema de combate
 La lógica debe:
